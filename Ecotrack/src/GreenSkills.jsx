@@ -4,9 +4,9 @@ import React from 'react';
 const GreenSkills = ({ data }) => {
   const metrics = [
     { title: 'Courses Available', value: '12', icon: 'fas fa-book' },
-    { title: 'Trained Ambassadors', value: '350+', icon: 'fas fa-users' },
+    { title: 'Trained Ambassadors', value: '50+', icon: 'fas fa-users' },
     { title: 'Completion Rate', value: '85%', icon: 'fas fa-certificate' },
-    { title: 'Job Placements', value: '120+', icon: 'fas fa-briefcase' }
+    { title: 'Job Placements', value: '20+', icon: 'fas fa-briefcase' }
   ];
 
   const courses = [

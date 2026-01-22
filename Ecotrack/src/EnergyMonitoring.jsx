@@ -49,16 +49,16 @@ const EnergyMonitoring = ({ data }) => {
 
   const metrics = [
     { title: 'Current Usage', value: '4.2 kW', icon: 'fas fa-bolt' },
-    { title: 'Monthly Cost', value: '₦8,450', icon: 'fas fa-money-bill-wave' },
+    { title: 'Monthly Cost', value: 'Ksh 8,450', icon: 'fas fa-money-bill-wave' },
     { title: 'CO₂ Saved', value: '42 kg', icon: 'fas fa-tree' },
     { title: 'Goal Achievement', value: '78%', icon: 'fas fa-trophy' }
   ];
 
   const applianceData = [
-    { appliance: 'Refrigerator', consumption: '150W', usage: '24 hrs', cost: '₦2,400' },
-    { appliance: 'Air Conditioner', consumption: '1000W', usage: '8 hrs', cost: '₦3,200' },
-    { appliance: 'Lighting', consumption: '60W', usage: '10 hrs', cost: '₦720' },
-    { appliance: 'TV & Electronics', consumption: '120W', usage: '6 hrs', cost: '₦432' }
+    { appliance: 'Refrigerator', consumption: '150W', usage: '24 hrs', cost: 'Ksh 2,400' },
+    { appliance: 'Air Conditioner', consumption: '1000W', usage: '8 hrs', cost: 'Ksh 3,200' },
+    { appliance: 'Lighting', consumption: '60W', usage: '10 hrs', cost: 'KSh 720' },
+    { appliance: 'TV & Electronics', consumption: '120W', usage: '6 hrs', cost: 'Ksh 432' }
   ];
 
   return (

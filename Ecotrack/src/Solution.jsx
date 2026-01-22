@@ -71,7 +71,7 @@ const Solution = () => {
           </div>
           <div className="metric-card">
             <i className="fas fa-hand-holding-usd"></i>
-            <div className="metric-value">₦2.5M</div>
+            <div className="metric-value">Ksh 250 000</div>
             <div className="metric-title">Saved in Energy Costs</div>
           </div>
         </div>

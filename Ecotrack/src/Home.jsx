@@ -7,7 +7,7 @@ const Home = () => {
       <section className="hero">
         <div className="container">
           <h1>Empowering Sustainable Communities in Africa</h1>
-          <p>EcoTrack Africa is a digital platform providing real-time energy monitoring, waste management solutions, and green skills training for households, SMEs, and institutions across Sub-Saharan Africa.</p>
+          <p>EcoTrack Africa is a digital platform providing real-time energy monitoring, waste management solutions, and green skills training for households, SMEs, and institutions across  Africa.</p>
           <a href="#dashboard" className="cta-button">Explore Dashboard</a>
         </div>
       </section>

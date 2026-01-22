@@ -6,14 +6,14 @@ const WasteManagement = ({ data }) => {
     { title: 'Weekly Waste', value: '12 kg', icon: 'fas fa-trash' },
     { title: 'Recycling Rate', value: '65%', icon: 'fas fa-recycle' },
     { title: 'Until Next Pickup', value: '2 days', icon: 'fas fa-calendar' },
-    { title: 'Recycling Earnings', value: '₦1,200', icon: 'fas fa-coins' }
+    { title: 'Recycling Earnings', value: 'Ksh 1,200', icon: 'fas fa-coins' }
   ];
 
   const recyclingData = [
-    { material: 'Plastic', quantity: '3.5 kg', date: 'May 15, 2023', status: 'Scheduled' },
-    { material: 'Paper', quantity: '2.1 kg', date: 'May 15, 2023', status: 'Scheduled' },
-    { material: 'Glass', quantity: '1.8 kg', date: 'May 22, 2023', status: 'Pending' },
-    { material: 'Metal', quantity: '0.9 kg', date: 'May 22, 2023', status: 'Pending' }
+    { material: 'Plastic', quantity: '3.5 kg', date: 'August 15, 2025', status: 'Scheduled' },
+    { material: 'Paper', quantity: '2.1 kg', date: 'August 15, 2025', status: 'Scheduled' },
+    { material: 'Glass', quantity: '1.8 kg', date: 'August 22, 2025', status: 'Pending' },
+    { material: 'Metal', quantity: '0.9 kg', date: 'August 22, 2025', status: 'Pending' }
   ];
 
   return (
